@@ -131,8 +131,7 @@ Conversely, to increase randomness, raise the value closer to 1.0."
                                                ("gpt-5" :temperature)
                                                ("gpt-5.4" :temperature)
                                                ("gpt-5-mini" :temperature)
-                                               ("gpt-5-nano" :temperature)
-                                               ("gpt-5.5" :temperature))
+                                               ("gpt-5-nano" :temperature))
   "Alist mapping model names to unsupported parameter keywords.
 
 An alist mapping GPT model names to a list of unsupported parameter
